@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Noto Sans Mono, monospace">
+  <rect width="1200" height="630" fill="#1c1c21"/>
+  <rect y="606" width="1200" height="24" fill="#A1C6EA"/>
+  <g transform="translate(80 150) scale(0.64)">
+    <path d="M112 64h208l96 96v272a16 16 0 0 1-16 16H112a16 16 0 0 1-16-16V80a16 16 0 0 1 16-16z" fill="#A1C6EA"/>
+    <path d="M320 64l96 96h-80a16 16 0 0 1-16-16z" fill="#f0e68c"/>
+    <g stroke="#1c1c21" stroke-width="34" stroke-linecap="round">
+      <path d="M148 280v40M202 236v128M256 196v208M310 250v100M364 278v44"/>
+    </g>
+  </g>
+  <g font-weight="bold">
+    <text x="420" y="230" font-size="68" fill="#e0e0e6">Gerador de</text>
+    <text x="420" y="316" font-size="68" fill="#e0e0e6">Páginas Wiki</text>
+    <text x="420" y="390" font-size="40" fill="#A1C6EA">Vocal Synth Brasil</text>
+  </g>
+  <text x="420" y="462" font-size="28" fill="#a0a0b0">Crie e edite a página do seu</text>
+  <text x="420" y="502" font-size="28" fill="#a0a0b0">banco de voz, sem escrever código.</text>
+</svg>
